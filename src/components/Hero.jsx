@@ -86,7 +86,7 @@ export default function Hero() {
       // Wait before starting to delete
       timer = setTimeout(() => setIsDeleting(true), 2000);
     } else if (isDeleting && currentText === "") {
-      isDeleting(false);
+      setIsDeleting(false);
       setTitleIndex((prev) => (prev + 1) % titles.length);
     } else {
       timer = setTimeout(() => {
